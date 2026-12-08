@@ -1,0 +1,27 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Drawer" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cajón" } }
+      }
+    },
+    "CFBundleName" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Drawer" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cajón" } }
+      }
+    },
+    "NSHumanReadableCopyright" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 Racks Labs" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 Racks Labs" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
